@@ -957,9 +957,9 @@ const AUTHORS = {
     "exampleVersion": 0,
     "sutta": true,
     "stats": {
-      "sutta": 113,
-      "sutta/kn": 113,
-      "sutta/kn/mil": 113
+      "sutta": 114,
+      "sutta/kn": 114,
+      "sutta/kn/mil": 114
     }
   },
   "ru:syrkin": {
@@ -1090,7 +1090,7 @@ const AUTHORS = {
     "exampleVersion": 0,
     "sutta": true,
     "stats": {
-      "sutta": 38,
+      "sutta": 39,
       "sutta/an": 12,
       "sutta/an/an6": 4,
       "sutta/an/an7": 1,
@@ -1103,7 +1103,10 @@ const AUTHORS = {
       "sutta/sn/sn22": 8,
       "sutta/sn/sn35": 2,
       "sutta/sn/sn46": 2,
-      "sutta/sn/sn47": 1
+      "sutta/sn/sn47": 1,
+      "sutta/kn": 1,
+      "sutta/kn/ud": 1,
+      "sutta/kn/ud/vagga1": 1
     }
   },
   "th:dhiranandi": {
