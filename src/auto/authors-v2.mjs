@@ -957,9 +957,9 @@ const AUTHORS = {
     "exampleVersion": 0,
     "sutta": true,
     "stats": {
-      "sutta": 114,
-      "sutta/kn": 114,
-      "sutta/kn/mil": 114
+      "sutta": 115,
+      "sutta/kn": 115,
+      "sutta/kn/mil": 115
     }
   },
   "ru:syrkin": {
