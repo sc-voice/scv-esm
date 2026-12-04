@@ -511,6 +511,18 @@ const AUTHORS = {
     "exampleVersion": 0,
     "lang": "tr"
   },
+  "ufukcakmakci": {
+    "type": "translator",
+    "name": "Ufuk Çakmakçı",
+    "author": "ufukcakmakci",
+    "exampleVersion": 0
+  },
+  "cemsen": {
+    "type": "translator",
+    "name": "Cem Şen",
+    "author": "cemsen",
+    "exampleVersion": 0
+  },
   "magesh": {
     "type": "translator",
     "name": "Upasaka Magesh",
