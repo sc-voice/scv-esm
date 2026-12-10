@@ -658,7 +658,7 @@ const AUTHORS = {
     "exampleVersion": 0,
     "sutta": true,
     "stats": {
-      "sutta": 333,
+      "sutta": 353,
       "sutta/an": 71,
       "sutta/an/an1": 2,
       "sutta/an/an3": 7,
@@ -671,8 +671,8 @@ const AUTHORS = {
       "sutta/an/an10": 6,
       "sutta/an/an11": 1,
       "sutta/dn": 2,
-      "sutta/kn": 109,
-      "sutta/kn/iti": 103,
+      "sutta/kn": 121,
+      "sutta/kn/iti": 107,
       "sutta/kn/iti/vagga1": 10,
       "sutta/kn/iti/vagga2": 10,
       "sutta/kn/iti/vagga3": 7,
@@ -683,18 +683,19 @@ const AUTHORS = {
       "sutta/kn/iti/vagga8": 10,
       "sutta/kn/iti/vagga9": 10,
       "sutta/kn/iti/vagga10": 10,
-      "sutta/kn/iti/vagga11": 4,
+      "sutta/kn/iti/vagga11": 8,
       "sutta/mn": 24,
-      "sutta/sn": 127,
+      "sutta/sn": 135,
       "sutta/sn/sn1": 3,
       "sutta/sn/sn2": 1,
-      "sutta/sn/sn4": 2,
+      "sutta/sn/sn4": 6,
       "sutta/sn/sn11": 3,
-      "sutta/sn/sn12": 9,
+      "sutta/sn/sn12": 11,
       "sutta/sn/sn15": 20,
-      "sutta/sn/sn22": 19,
+      "sutta/sn/sn22": 20,
       "sutta/sn/sn35": 21,
       "sutta/sn/sn36": 1,
+      "sutta/sn/sn42": 1,
       "sutta/sn/sn45": 2,
       "sutta/sn/sn46": 23,
       "sutta/sn/sn47": 1,
@@ -709,7 +710,10 @@ const AUTHORS = {
       "sutta/kn/snp": 6,
       "sutta/kn/snp/vagga1": 1,
       "sutta/kn/snp/vagga2": 1,
-      "sutta/kn/snp/vagga5": 4
+      "sutta/kn/snp/vagga5": 4,
+      "sutta/kn/ud": 8,
+      "sutta/kn/ud/vagga1": 4,
+      "sutta/kn/ud/vagga8": 4
     }
   },
   "gu:trush": {
@@ -957,9 +961,9 @@ const AUTHORS = {
     "exampleVersion": 0,
     "sutta": true,
     "stats": {
-      "sutta": 117,
-      "sutta/kn": 117,
-      "sutta/kn/mil": 117
+      "sutta": 118,
+      "sutta/kn": 118,
+      "sutta/kn/mil": 118
     }
   },
   "ru:syrkin": {
