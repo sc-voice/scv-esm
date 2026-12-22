@@ -1096,13 +1096,15 @@ const AUTHORS = {
     "exampleVersion": 0,
     "sutta": true,
     "stats": {
-      "sutta": 41,
+      "sutta": 42,
       "sutta/an": 13,
       "sutta/an/an6": 4,
       "sutta/an/an7": 1,
       "sutta/an/an8": 6,
       "sutta/an/an9": 1,
       "sutta/an/an11": 1,
+      "sutta/kn": 2,
+      "sutta/kn/kp": 1,
       "sutta/mn": 4,
       "sutta/sn": 23,
       "sutta/sn/sn3": 9,
@@ -1111,7 +1113,6 @@ const AUTHORS = {
       "sutta/sn/sn35": 2,
       "sutta/sn/sn46": 2,
       "sutta/sn/sn47": 1,
-      "sutta/kn": 1,
       "sutta/kn/ud": 1,
       "sutta/kn/ud/vagga1": 1
     }
